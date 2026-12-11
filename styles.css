@@ -205,3 +205,5 @@ tbody th{white-space:normal}
 .social+.social{margin-left:8px}
 .hero.hero-compact{padding-top:56px;padding-bottom:48px;gap:16px}
 @media (max-width:900px){.hero.hero-compact{padding-top:40px;padding-bottom:36px}}
+.score-list{padding-left:20px;margin:0 0 20px}
+.score-list li{margin:10px 0}
