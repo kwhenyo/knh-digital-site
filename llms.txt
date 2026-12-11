@@ -10,6 +10,7 @@
 - Process and documentation: runbooks, procedures, trackers, dashboards, and report templates. From $750
 - AI governance and policy: AI use policies, tool inventories, risk reviews, and staff guidelines. From $1,000
 - Website design and development: business websites, redesigns, landing pages, and ongoing maintenance. From $1,500
+- AI search visibility audit: checks how ChatGPT, Google AI Overviews and AI Mode, Gemini, and Perplexity describe a business, then fixes business details, llms.txt, crawler access, and Google Business Profile data. Quoted per project: https://knhdigital.com/website-design.html#ai-visibility
 
 ## Where we work
 Washington, DC metro area in person. Clients nationwide remotely.
