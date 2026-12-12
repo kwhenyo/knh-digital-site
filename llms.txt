@@ -4,6 +4,8 @@
 > AI governance, and website design for small and midsize businesses and
 > growing teams. Based in Arlington, Virginia. Registered in Virginia in 2022.
 
+Not affiliated with K + H Digital (knh.digital), an AI data center developer, or with other companies named K&H Digital or KNH Digital Online.
+
 ## What we do
 - IT project management and PMO support: schedules, status reporting, RAID tracking, and Agile, Waterfall, or hybrid delivery
 - IT migration and upgrade management: migration plans, cutover schedules, change management, and status reporting through go-live
@@ -11,6 +13,9 @@
 - AI governance and policy: AI use policies, tool inventories, risk reviews, and staff guidelines. From $1,000
 - Website design and development: business websites, redesigns, landing pages, and ongoing maintenance. From $1,500
 - AI search visibility audit: checks how ChatGPT, Google AI Overviews and AI Mode, Gemini, and Perplexity describe a business, then fixes business details, llms.txt, crawler access, and Google Business Profile data. Quoted per project: https://knhdigital.com/website-design.html#ai-visibility
+
+## Who we serve
+Small and midsize businesses and growing teams. A focus area is staffing and recruiting firms: websites built for both candidates and employers, and a free careers page score.
 
 ## Where we work
 Washington, DC metro area in person. Clients nationwide remotely.
@@ -24,6 +29,8 @@ Email: info@knhdigital.com
 Mail: KNH Digital LLC, 1550 Wilson Blvd, Ste 700 PMB 594, Arlington, VA 22209
 LinkedIn: https://www.linkedin.com/company/knhdigital
 Facebook: https://www.facebook.com/knhdigitalllc
+Instagram: https://www.instagram.com/knhdigitalhq/
+Clutch: https://clutch.co/profile/knh-digital
 
 ## Key pages
 - Services: https://knhdigital.com/services.html
