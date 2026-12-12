@@ -12,7 +12,7 @@ Not affiliated with K + H Digital (knh.digital), an AI data center developer, or
 - Process and documentation: runbooks, procedures, trackers, dashboards, and report templates. From $750
 - AI governance and policy: AI use policies, tool inventories, risk reviews, and staff guidelines. From $1,000
 - Website design and development: business websites, redesigns, landing pages, and ongoing maintenance. From $1,500
-- AI search visibility audit: checks how ChatGPT, Google AI Overviews and AI Mode, Gemini, and Perplexity describe a business, then fixes business details, llms.txt, crawler access, and Google Business Profile data. Quoted per project: https://knhdigital.com/website-design.html#ai-visibility
+- AI search visibility audit: checks how ChatGPT, Google AI Overviews and AI Mode, Gemini, and Perplexity describe a business, then fixes business details, llms.txt, crawler access, and Google Business Profile data. Quoted per project: https://knhdigital.com/website-design#ai-visibility
 
 ## Who we serve
 Small and midsize businesses and growing teams. A focus area is staffing and recruiting firms: websites built for both candidates and employers, and a free careers page score.
@@ -33,14 +33,14 @@ Instagram: https://www.instagram.com/knhdigitalhq/
 Clutch: https://clutch.co/profile/knh-digital
 
 ## Key pages
-- Services: https://knhdigital.com/services.html
-- IT project management: https://knhdigital.com/it-project-management.html
-- IT migration: https://knhdigital.com/it-migration.html
-- Process and documentation: https://knhdigital.com/process-documentation.html
-- AI governance: https://knhdigital.com/ai-governance.html
-- Website design: https://knhdigital.com/website-design.html
-- Free careers page score for staffing and recruiting firms: https://knhdigital.com/careers-page-score.html
-- Our work: https://knhdigital.com/work.html
-- Case study, staffing agency website (PMB Talent Partners): https://knhdigital.com/staffing-website-case-study.html
-- About: https://knhdigital.com/about.html
-- Contact: https://knhdigital.com/contact.html
+- Services: https://knhdigital.com/services
+- IT project management: https://knhdigital.com/it-project-management
+- IT migration: https://knhdigital.com/it-migration
+- Process and documentation: https://knhdigital.com/process-documentation
+- AI governance: https://knhdigital.com/ai-governance
+- Website design: https://knhdigital.com/website-design
+- Free careers page score for staffing and recruiting firms: https://knhdigital.com/careers-page-score
+- Our work: https://knhdigital.com/work
+- Case study, staffing agency website (PMB Talent Partners): https://knhdigital.com/staffing-website-case-study
+- About: https://knhdigital.com/about
+- Contact: https://knhdigital.com/contact
