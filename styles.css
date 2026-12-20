@@ -415,3 +415,7 @@ h1,.section h2,.band-inner h2,.cta-row h2,.case-body h2{font-family:var(--serif)
 .offer-preview{max-width:300px;transform:none}
 .offer-sec + .article.section{padding-top:32px}
 }
+
+/* footer privacy link */
+.copy a{color:inherit;text-decoration:underline;text-underline-offset:3px;margin-left:10px}
+.copy a:hover{color:var(--white)}
