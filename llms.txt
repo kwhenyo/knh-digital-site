@@ -12,7 +12,7 @@ Not affiliated with K + H Digital (knh.digital), an AI data center developer, or
 - Process and documentation: runbooks, procedures, trackers, dashboards, and report templates. From $750
 - AI governance and policy: AI use policies, tool inventories, risk reviews, and staff guidelines. From $1,000
 - Website design and development: business websites, redesigns, landing pages, and ongoing maintenance. From $1,500
-- AI search visibility audit: checks how ChatGPT, Google AI Overviews and AI Mode, Gemini, and Perplexity describe a business, then fixes business details, llms.txt, crawler access, and Google Business Profile data. Quoted per project: https://knhdigital.com/website-design#ai-visibility
+- [AI search visibility audit: checks how ChatGPT, Google AI Overviews and AI Mode, Gemini, and Perplexity describe a business, then fixes business details, llms.txt, crawler access, and Google Business Profile data. Quoted per project](https://knhdigital.com/website-design#ai-visibility)
 
 ## Who we serve
 Small and midsize businesses and growing teams. A focus area is staffing and recruiting firms: websites built for both candidates and employers, and a free careers page score.
@@ -21,30 +21,30 @@ Small and midsize businesses and growing teams. A focus area is staffing and rec
 Washington, DC metro area in person. Clients nationwide remotely.
 
 ## Who leads the work
-Kwami Henyo, founder. PMP, Scrum Master, ITIL 4, CompTIA Security+, M.S. Cybersecurity. LinkedIn: https://www.linkedin.com/in/kwami-henyo-pmp-09b40989/
+Kwami Henyo, founder. PMP, Scrum Master, ITIL 4, CompTIA Security+, M.S. Cybersecurity. [LinkedIn profile](https://www.linkedin.com/in/kwami-henyo-pmp-09b40989/)
 
 ## Contact
-Phone: (571) 586-1581
-Email: info@knhdigital.com
-Mail: KNH Digital LLC, 1550 Wilson Blvd, Ste 700 PMB 594, Arlington, VA 22209
-LinkedIn: https://www.linkedin.com/company/knhdigital
-Facebook: https://www.facebook.com/knhdigitalllc
-Instagram: https://www.instagram.com/knhdigitalhq/
-Clutch: https://clutch.co/profile/knh-digital
+- Phone: (571) 586-1581
+- Email: [info@knhdigital.com](mailto:info@knhdigital.com)
+- Mail: KNH Digital LLC, 1550 Wilson Blvd, Ste 700 PMB 594, Arlington, VA 22209
+- [LinkedIn](https://www.linkedin.com/company/knhdigital)
+- [Facebook](https://www.facebook.com/knhdigitalllc)
+- [Instagram](https://www.instagram.com/knhdigitalhq/)
+- [Clutch](https://clutch.co/profile/knh-digital)
 
 ## Key pages
-- Services: https://knhdigital.com/services
-- IT project management: https://knhdigital.com/it-project-management
-- IT migration: https://knhdigital.com/it-migration
-- Process and documentation: https://knhdigital.com/process-documentation
-- AI governance: https://knhdigital.com/ai-governance
-- Website design: https://knhdigital.com/website-design
-- Free careers page score for staffing and recruiting firms: https://knhdigital.com/careers-page-score
-- Our work: https://knhdigital.com/work
-- Case study, staffing agency website (PMB Talent Partners): https://knhdigital.com/staffing-website-case-study
-- Resources for staffing and recruiting firms: https://knhdigital.com/resources
-- What a staffing agency website needs (checklist): https://knhdigital.com/staffing-agency-website-checklist
-- 5 careers page mistakes costing staffing firms applicants: https://knhdigital.com/careers-page-mistakes
-- How staffing firms get found on Google and in AI search: https://knhdigital.com/staffing-firm-google-ai-search
-- About: https://knhdigital.com/about
-- Contact: https://knhdigital.com/contact
+- [Services](https://knhdigital.com/services)
+- [IT project management](https://knhdigital.com/it-project-management)
+- [IT migration](https://knhdigital.com/it-migration)
+- [Process and documentation](https://knhdigital.com/process-documentation)
+- [AI governance](https://knhdigital.com/ai-governance)
+- [Website design](https://knhdigital.com/website-design)
+- [Free careers page score for staffing and recruiting firms](https://knhdigital.com/careers-page-score)
+- [Our work](https://knhdigital.com/work)
+- [Case study, staffing agency website (PMB Talent Partners)](https://knhdigital.com/staffing-website-case-study)
+- [Resources for staffing and recruiting firms](https://knhdigital.com/resources)
+- [What a staffing agency website needs (checklist)](https://knhdigital.com/staffing-agency-website-checklist)
+- [5 careers page mistakes costing staffing firms applicants](https://knhdigital.com/careers-page-mistakes)
+- [How staffing firms get found on Google and in AI search](https://knhdigital.com/staffing-firm-google-ai-search)
+- [About](https://knhdigital.com/about)
+- [Contact](https://knhdigital.com/contact)
